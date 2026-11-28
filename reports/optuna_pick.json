@@ -1,0 +1,24 @@
+[
+ {
+  "colsample_bytree": 0.8586,
+  "extra_trees": true,
+  "learning_rate": 0.0528,
+  "max_depth": 2,
+  "min_child_samples": 54,
+  "num_leaves": 3,
+  "reg_alpha": 2.684,
+  "reg_lambda": 37.5722,
+  "subsample": 0.852
+ },
+ {
+  "colsample_bytree": 0.8561665399153658,
+  "extra_trees": true,
+  "learning_rate": 0.0520296645943872,
+  "max_depth": 2,
+  "min_child_samples": 53,
+  "num_leaves": 3,
+  "reg_alpha": 2.230173097571727,
+  "reg_lambda": 28.08912614262559,
+  "subsample": 0.8278450643551372
+ }
+]

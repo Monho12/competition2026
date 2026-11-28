@@ -1,0 +1,41 @@
+{
+  "n_train": 20000,
+  "n_test": 15000,
+  "target_rate": 0.12525,
+  "numeric": [
+    "BALANCE",
+    "DISTRIBUTED_AMOUNT",
+    "NUMBER_OF_ACTIVE_LOANS",
+    "NUMBER_OF_PAID_LOANS",
+    "LOANS_FROM_BANK",
+    "LOANS_FROM_BBSB",
+    "TOTAL_DISBURSED_LOAN_AMOUNT",
+    "TOTAL_ACTIVE_LOANS_DISBURSED_AMOUNT",
+    "INCOME_AMOUNT"
+  ],
+  "categorical": [],
+  "low_card_numeric": [],
+  "deterministic_relations": [
+    "`BALANCE` ≤ `TOTAL_DISBURSED_LOAN_AMOUNT` мөрийн 99.50%-д (зөрчил 100 мөр)",
+    "`NUMBER_OF_ACTIVE_LOANS` ≤ `BALANCE` мөрийн 99.98%-д (зөрчил 4 мөр)",
+    "`NUMBER_OF_ACTIVE_LOANS` ≤ `TOTAL_ACTIVE_LOANS_DISBURSED_AMOUNT` мөрийн 100.00%-д (зөрчил 0 мөр)",
+    "`TOTAL_ACTIVE_LOANS_DISBURSED_AMOUNT` ≤ `TOTAL_DISBURSED_LOAN_AMOUNT` мөрийн 100.00%-д (зөрчил 0 мөр)"
+  ],
+  "auc_id_target": 0.4985417561561644,
+  "auc_row_target": 0.4985417561561644,
+  "auc_id_split": 0.4977412766666666,
+  "dup_rows_train": 0,
+  "test_exact_in_train": 0,
+  "adversarial_auc": 0.49950333,
+  "single_feature_auc": {
+    "DISTRIBUTED_AMOUNT": 0.7281,
+    "TOTAL_ACTIVE_LOANS_DISBURSED_AMOUNT": 0.6697,
+    "BALANCE": 0.6689,
+    "NUMBER_OF_ACTIVE_LOANS": 0.6487,
+    "LOANS_FROM_BBSB": 0.6284,
+    "LOANS_FROM_BANK": 0.6154,
+    "NUMBER_OF_PAID_LOANS": 0.5625,
+    "INCOME_AMOUNT": 0.5406,
+    "TOTAL_DISBURSED_LOAN_AMOUNT": 0.5341
+  }
+}

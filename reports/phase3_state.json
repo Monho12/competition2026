@@ -1,0 +1,178 @@
+{
+  "single_lr": [
+    {
+      "group": "burden",
+      "cv_mean": 0.7685154792824562,
+      "diff": 0.00035303309737579893,
+      "diff_std": 0.0009433800441452553,
+      "wins": 11,
+      "keep": false
+    },
+    {
+      "group": "history",
+      "cv_mean": 0.7683052871108312,
+      "diff": 0.00014284092575067575,
+      "diff_std": 0.0014445764122797192,
+      "wins": 8,
+      "keep": false
+    },
+    {
+      "group": "amt_hist",
+      "cv_mean": 0.7681673520635208,
+      "diff": 4.905878440338481e-06,
+      "diff_std": 0.001833114495123024,
+      "wins": 8,
+      "keep": false
+    },
+    {
+      "group": "missing",
+      "cv_mean": 0.7681618377040337,
+      "diff": -6.084810468302375e-07,
+      "diff_std": 4.875626439838191e-05,
+      "wins": 6,
+      "keep": false
+    },
+    {
+      "group": "bank",
+      "cv_mean": 0.7679427464970981,
+      "diff": -0.00021969968798234428,
+      "diff_std": 0.0005966543238079377,
+      "wins": 4,
+      "keep": false
+    },
+    {
+      "group": "synth",
+      "cv_mean": 0.7676156118742793,
+      "diff": -0.0005468343108010921,
+      "diff_std": 0.0009218590179486056,
+      "wins": 5,
+      "keep": false
+    },
+    {
+      "group": "perloan",
+      "cv_mean": 0.7675309949787003,
+      "diff": -0.0006314512063801884,
+      "diff_std": 0.001791772255996962,
+      "wins": 9,
+      "keep": false
+    }
+  ],
+  "single_lgb": [
+    {
+      "group": "missing",
+      "cv_mean": 0.7740671462638219,
+      "diff": 0.00046158991914236523,
+      "diff_std": 0.001313248683440237,
+      "wins": 10,
+      "keep": false
+    },
+    {
+      "group": "bank",
+      "cv_mean": 0.7740139422022867,
+      "diff": 0.0004083858576074295,
+      "diff_std": 0.0011827189887739624,
+      "wins": 11,
+      "keep": false
+    },
+    {
+      "group": "synth",
+      "cv_mean": 0.7739868267656361,
+      "diff": 0.00038127042095665865,
+      "diff_std": 0.0015808675339954608,
+      "wins": 7,
+      "keep": false
+    },
+    {
+      "group": "amt_hist",
+      "cv_mean": 0.7729780982951693,
+      "diff": -0.0006274580495102248,
+      "diff_std": 0.0022380024382194063,
+      "wins": 7,
+      "keep": false
+    },
+    {
+      "group": "history",
+      "cv_mean": 0.7728176494491248,
+      "diff": -0.0007879068955544429,
+      "diff_std": 0.0017695946146464442,
+      "wins": 6,
+      "keep": false
+    },
+    {
+      "group": "burden",
+      "cv_mean": 0.7724357895621542,
+      "diff": -0.0011697667825252796,
+      "diff_std": 0.0017545747851184185,
+      "wins": 5,
+      "keep": false
+    },
+    {
+      "group": "perloan",
+      "cv_mean": 0.7722412467624531,
+      "diff": -0.0013643095822264565,
+      "diff_std": 0.0017010334639060351,
+      "wins": 3,
+      "keep": false
+    }
+  ],
+  "greedy_lgb": {
+    "final": [],
+    "log": [
+      {
+        "add": "missing",
+        "to": "base",
+        "cv_mean": 0.7740671462638219,
+        "diff": 0.00046158991914236523,
+        "wins": 10,
+        "kept": false
+      },
+      {
+        "add": "bank",
+        "to": "base",
+        "cv_mean": 0.7740139422022867,
+        "diff": 0.0004083858576074295,
+        "wins": 11,
+        "kept": false
+      },
+      {
+        "add": "synth",
+        "to": "base",
+        "cv_mean": 0.7739868267656361,
+        "diff": 0.00038127042095665865,
+        "wins": 7,
+        "kept": false
+      }
+    ],
+    "loo": []
+  },
+  "greedy_lr": {
+    "final": [],
+    "log": [
+      {
+        "add": "burden",
+        "to": "base",
+        "cv_mean": 0.7685154792824562,
+        "diff": 0.00035303309737579893,
+        "wins": 11,
+        "kept": false
+      },
+      {
+        "add": "history",
+        "to": "base",
+        "cv_mean": 0.7683052871108312,
+        "diff": 0.00014284092575067575,
+        "wins": 8,
+        "kept": false
+      },
+      {
+        "add": "amt_hist",
+        "to": "base",
+        "cv_mean": 0.7681673520635208,
+        "diff": 4.905878440338481e-06,
+        "wins": 8,
+        "kept": false
+      }
+    ],
+    "loo": []
+  }
+}
